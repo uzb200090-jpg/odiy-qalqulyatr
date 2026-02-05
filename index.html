@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulyator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Kalkulyator</h1>
+
+  <input id="num1" type="number" placeholder="1-sonni kiriting">
+
+  <input id="num2" type="number" placeholder="2-sonni kiriting">
+
+    <select id="sel">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+    <option value="%">%</option>
+    <option value="^">xʸ</option>
+  </select>
+  <br><br>
+
+  <button onclick="calc()">Hisobla</button>
+  <button onclick="clearInputs()">Tozalash</button>
+
+  <p id="res">Natija: </p>
+
+  <script src="app.js"></script>
+</body>
+</html>
